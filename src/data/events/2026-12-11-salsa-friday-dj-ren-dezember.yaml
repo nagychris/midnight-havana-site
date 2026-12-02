@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../event.schema.json
+
+date: "2026-12-11"
+slug: salsa-friday-dj-ren-dezember
+title:
+  de: Salsa Friday mit DJ Ren
+  en: Salsa Friday with DJ Ren
+summary:
+  de: DJ Ren aus Argentinien bringt Erfahrung, Energie und ein feines Gespür für die Tanzfläche zu Midnight Havana.
+  en: DJ Ren from Argentina brings experience, energy and a fine feel for the dance floor to Midnight Havana.
+description:
+  de: |-
+    Seine Sets überzeugen mit einer starken Auswahl aus der Salsa Welt und sind immer nah an der Stimmung im Raum.
+
+    Freut euch auf einen abwechslungsreichen, tanzbaren Mix, der den Abend trägt und genau die Songs liefert, bei denen man gern noch ein bisschen länger auf der Tanzfläche bleibt.
+  en: |-
+    His sets stand out with a strong selection from the world of salsa and always stay close to the mood in the room.
+
+    Look forward to a varied, danceable mix that carries the night and delivers exactly the songs that keep you on the dance floor a little longer.
+seoTitle:
+  de: Salsa Friday Berlin mit DJ Ren | Midnight Havana
+  en: Salsa Friday Berlin with DJ Ren | Midnight Havana
+seoDescription:
+  de: Salsa Friday in Berlin mit Salsa Cubana, Rueda de Casino und DJ Ren aus Argentinien. Social Dance ab 21:00 im Tangoloft Berlin.
+  en: Salsa Friday in Berlin with Cuban salsa, Rueda de Casino and DJ Ren from Argentina. Social dance from 21:00 at Tangoloft Berlin.
+dj: DJ Ren
+teachers:
+  - Helen
+  - Yago
+  - Sassan
+badges: []
+image: venue-hall-evening.jpg
+priceNote: null
+cancelled: false
+bookingLinks:
+  salsa-basics: https://www.eversports.de/org/activity/93cbc119-9367-44ba-84af-b4558114b622
+  rueda-beginner: https://www.eversports.de/org/activity/5d588e3e-90e5-4694-a166-0943da5f1e6b
+  salsa-beginner: https://www.eversports.de/org/activity/57f7c9fa-ff49-4d5e-8496-340e0b17c7d3
+  rueda-advanced: https://www.eversports.de/org/activity/805eed54-ff73-4494-97dc-dea7bf5e0d90
+extras: []
