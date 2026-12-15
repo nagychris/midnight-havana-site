@@ -5,6 +5,35 @@ Berlin (Kreuzberg): classes from 19:00, social dance from 21:00. Astro 7
 (static), Tailwind v4, no client framework, deployed to Netlify. `README.md`
 explains how to add events and booking links; `TASKS.md` is the build plan.
 
+## Working with the owner (Netlify Agent Runs)
+
+Requests in Agent Runs usually come from the owner, who is not a developer.
+
+- **Always answer in German**, in plain words. No file names, commands or
+  code unless they ask. Say what changed on the website, not in the code.
+- **Take facts exactly as given:** dates, times, names, prices and booking
+  links. If something looks wrong (not a Friday, a date in the past, a link
+  for another date), ask before changing anything. Never invent a booking
+  link; leave it empty and say it is missing.
+- **Stay within the request.** Events (`src/data/events/`) and photos are
+  theirs to change freely. For anything else, such as other texts, prices
+  or design, first say in one or two sentences what would change and wait
+  for a yes.
+- **Never touch:** the legal pages (Impressum, Datenschutz, AGB and their
+  English versions), `netlify.toml`, `astro.config.mjs`, `package.json`,
+  dependencies or scripts. If a request needs one of these, say that
+  Christopher has to do it.
+- **Photos they send:** save under `src/assets/photos/` with a descriptive
+  kebab-case name, at most 2400px on the long edge, without camera metadata
+  (see `scripts/import-photos.mjs`), and add German and English alt text in
+  `src/data/photos.ts`.
+- **Before you finish:** run `pnpm check-events` and `pnpm build`. Then
+  summarise in German, in three short lines: what you changed, which page
+  to look at in the preview, and what is still missing.
+- **End every finished change with:** „Wenn alles passt: oben rechts auf
+  ‚Agent pull request' klicken und dort auf ‚Merge pull request'. Danach ist
+  es in ein bis zwei Minuten online."
+
 ## Who the site is for
 
 - **Most visitors are on a phone.** Design and check mobile first. Vertical
