@@ -38,13 +38,13 @@ describe('priceTiersFor', () => {
 
 describe('formatPricePair', () => {
     it('puts the standard price first and the reduced price second', () => {
-        const tier = { id: 'oneClass', standard: 12, reduced: 8 } as const;
-        expect(formatPricePair(tier)).toBe('12 / 8 €');
+        const tier = { id: 'oneClass', standard: 15, reduced: 10 } as const;
+        expect(formatPricePair(tier)).toBe('15 / 10 €');
     });
 });
 
 describe('priceRange', () => {
     it('spans the cheapest reduced and the dearest standard ticket', () => {
-        expect(priceRange()).toEqual({ lowest: 8, highest: 20 });
+        expect(priceRange()).toEqual({ lowest: 8, highest: 25 });
     });
 });

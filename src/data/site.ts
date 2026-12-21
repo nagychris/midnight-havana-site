@@ -75,8 +75,8 @@ export const site = {
          */
         tiers: [
             { id: 'social', standard: 10, reduced: 8 },
-            { id: 'oneClass', standard: 12, reduced: 8 },
-            { id: 'twoClasses', standard: 20, reduced: 15 },
+            { id: 'oneClass', standard: 15, reduced: 10 },
+            { id: 'twoClasses', standard: 25, reduced: 18 },
         ],
     },
 

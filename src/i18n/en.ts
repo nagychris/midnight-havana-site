@@ -99,7 +99,7 @@ export const en: Translation = {
         eyebrowDisplay: 'Salsa Friday · Tangoloft, Kreuzberg',
         eyebrowNext: 'Next Salsa Friday',
         metaTimes: 'Classes 19:00 & 20:00 · Social from 21:00',
-        metaPrices: 'Social 10 € · with a class from 12 € · cloakroom included',
+        metaPrices: 'Social 10 € · with a class from 15 € · cloakroom included',
         metaVenue: 'Tangoloft · Pfuelstraße 5, Kreuzberg',
         headline: `${keepTogether('Cuban Salsa')} & ${keepTogether('Rueda de Casino')} ${keepTogether('in Berlin')}`,
         tagline: 'Learn salsa. Meet people. Dance your way into the weekend.',

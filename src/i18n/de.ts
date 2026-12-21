@@ -129,7 +129,7 @@ export const de = {
         eyebrowNext: 'Nächster Salsa Friday',
         /** The practical line under the headline, from the artboard. */
         metaTimes: 'Kurse 19:00 & 20:00 · Party ab 21:00',
-        metaPrices: 'Social 10 € · mit Kurs ab 12 € · Garderobe inklusive',
+        metaPrices: 'Social 10 € · mit Kurs ab 15 € · Garderobe inklusive',
         metaVenue: 'Tangoloft · Pfuelstraße 5, Kreuzberg',
         headline: `${keepTogether('Salsa Cubana')} & ${keepTogether('Rueda de Casino')} ${keepTogether('in Berlin')}`,
         tagline: 'Lerne Salsa. Triff Menschen. Tanz durch den Freitagabend.',
