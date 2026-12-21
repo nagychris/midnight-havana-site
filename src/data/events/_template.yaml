@@ -49,8 +49,11 @@ seoTitle: null
 seoDescription: null
 # Wer an dem Abend auflegt.
 dj: null
-# Wer an dem Abend unterrichtet, z. B. ["Helen", "Yago"].
-teachers: []
+# Wer an dem Abend unterrichtet. Standard: Yago, Helen und Sassan.
+teachers:
+  - Yago
+  - Helen
+  - Sassan
 # Kleine Labels auf der Karte. Die Farbe ergibt sich aus der Reihenfolge: das
 # erste gold, das zweite grün, das dritte gedämpft. Labels, die nur den Titel
 # wiederholen, werden nicht angezeigt.
