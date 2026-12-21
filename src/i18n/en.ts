@@ -175,7 +175,7 @@ export const en: Translation = {
             twoClasses: '+2 classes',
         },
         cloakroomIncluded: 'cloakroom included',
-        priceIncluded: 'The cloakroom is always included.',
+        priceIncluded: 'Cloakroom included',
         pricePayment:
             'Cash or card at the door, or in advance through Eversports or Urban Sports Club.',
         crewHeading: 'Who is there',

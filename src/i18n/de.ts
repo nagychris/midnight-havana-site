@@ -205,7 +205,7 @@ export const de = {
             twoClasses: '+2 Kurse',
         },
         cloakroomIncluded: 'Garderobe inklusive',
-        priceIncluded: 'Die Garderobe ist immer inklusive.',
+        priceIncluded: 'Garderobe inklusive',
         pricePayment:
             'Bar oder Karte vor Ort, vorab über Eversports oder Urban Sports Club.',
         crewHeading: 'Wer da ist',
