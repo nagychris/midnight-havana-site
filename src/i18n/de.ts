@@ -190,12 +190,12 @@ export const de = {
         priceReduced: 'Studierende & geringes Einkommen',
         priceReducedShort: 'ermäßigt',
         priceUscShort: 'USC',
-        priceUscSocial: 'Nur Social mit Urban Sports Club Check-in:',
+        priceUscSocial: 'Social mit Urban Sports Club Check-in:',
         priceReducedHeading: 'Ermäßigt',
         priceReducedNote:
             'Ermäßigt gilt für Studierende und Menschen mit geringem Einkommen.',
         priceTiers: {
-            social: 'Nur Social',
+            social: 'Social',
             oneClass: '1 Kurs + Social',
             twoClasses: '2 Kurse + Social',
         },

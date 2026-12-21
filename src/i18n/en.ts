@@ -160,12 +160,12 @@ export const en: Translation = {
         priceReduced: 'Students & people on a low income',
         priceReducedShort: 'reduced',
         priceUscShort: 'USC',
-        priceUscSocial: 'Social dance only with an Urban Sports Club check-in:',
+        priceUscSocial: 'Social with an Urban Sports Club check-in:',
         priceReducedHeading: 'Reduced',
         priceReducedNote:
             'The reduced price is for students and people on a low income.',
         priceTiers: {
-            social: 'Social only',
+            social: 'Social',
             oneClass: '1 class + social',
             twoClasses: '2 classes + social',
         },
