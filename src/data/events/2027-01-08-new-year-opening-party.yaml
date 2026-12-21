@@ -24,7 +24,10 @@ seoDescription:
   de: New Year Opening Party bei Midnight Havana in Berlin mit EC Kuba DJ, Salsa Cubana, Rueda de Casino und Social Dance.
   en: New Year Opening Party at Midnight Havana in Berlin with EC Kuba DJ, Cuban salsa, Rueda de Casino and social dance.
 dj: EC Kuba DJ
-teachers: []
+teachers:
+  - Yago
+  - Helen
+  - Sassan
 badges:
   - de: New Year Opening Party
     en: New Year Opening Party
