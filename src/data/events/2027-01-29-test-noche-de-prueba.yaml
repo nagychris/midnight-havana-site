@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../event.schema.json
+
+date: "2027-01-29"
+slug: test-noche-de-prueba
+title:
+  de: "Test: Noche de Prueba"
+  en: "Test: Noche de Prueba"
+summary:
+  de: DJ Ejemplo bringt zum Monatsende Salsa Cubana, Timba und Son in den Tangoloft.
+  en: DJ Ejemplo brings Cuban salsa, timba and son to the Tangoloft at the end of the month.
+description:
+  de: |-
+    Freut euch auf einen langen Abend mit viel Energie auf der Tanzfläche und kubanischem Flair bis spät in die Nacht.
+
+    Kommt allein, mit Freunden oder als Paar, wir freuen uns auf euch.
+  en: |-
+    Look forward to a long night with lots of energy on the dance floor and Cuban flair until late.
+
+    Come on your own, with friends or as a couple, we look forward to seeing you.
+seoTitle:
+  de: "Test: Noche de Prueba mit DJ Ejemplo | Midnight Havana"
+  en: "Test: Noche de Prueba with DJ Ejemplo | Midnight Havana"
+seoDescription:
+  de: "Testtermin: Salsa Cubana, Timba und Son mit DJ Ejemplo im Tangoloft Berlin-Kreuzberg. Kurse ab 19:00, Social Dance ab 21:00."
+  en: "Test event: Cuban salsa, timba and son with DJ Ejemplo at Tangoloft Berlin-Kreuzberg. Classes from 19:00, social dance from 21:00."
+dj: DJ Ejemplo
+teachers:
+  - Helen
+  - Yago
+  - Sassan
+badges: []
+image: venue-hall-evening.jpg
+priceNote: null
+cancelled: false
+bookingLinks:
+  salsa-basics: null
+  rueda-beginner: null
+  salsa-beginner: null
+  rueda-advanced: null
+extras: []
