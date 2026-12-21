@@ -142,6 +142,8 @@ const headingId = `event-${event.date}`;
                         <span class="sm:hidden">{t.event.priceReducedShort}</span>
                         <span class="hidden sm:inline">{t.event.priceReduced}</span>{' '}
                         {socialPrice.reduced} €
+                        <span class="text-cream/40"> · </span>
+                        {t.event.priceUscShort} {site.prices.uscSocial} €
                     </span>
                     {/* Class prices in the same standard / reduced order as
                         the line above, kept to one short line on a phone. */}

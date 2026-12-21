@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../event.schema.json
+
+date: "2027-01-08"
+slug: new-year-opening-party
+title:
+  de: New Year Opening Party
+  en: New Year Opening Party
+summary:
+  de: Wir starten ins neue Jahr mit Cuban Salsa und EC Kuba DJ.
+  en: We kick off the new year with Cuban salsa and EC Kuba DJ.
+description:
+  de: |-
+    Am 8.01. eröffnen wir das neue Jahr bei Midnight Havana mit Kursen, Social Dance und EC Kuba DJ an den Decks.
+
+    Social Dance. Warm Nights. Real Connection.
+  en: |-
+    On 8 January we open the new year at Midnight Havana with classes, social dance and EC Kuba DJ on the decks.
+
+    Social Dance. Warm Nights. Real Connection.
+seoTitle:
+  de: New Year Salsa Party Berlin | Midnight Havana
+  en: New Year Salsa Party Berlin | Midnight Havana
+seoDescription:
+  de: New Year Opening Party bei Midnight Havana in Berlin mit EC Kuba DJ, Salsa Cubana, Rueda de Casino und Social Dance.
+  en: New Year Opening Party at Midnight Havana in Berlin with EC Kuba DJ, Cuban salsa, Rueda de Casino and social dance.
+dj: EC Kuba DJ
+teachers:
+  - Yago
+  - Helen
+  - Sassan
+badges:
+  - de: New Year Opening Party
+    en: New Year Opening Party
+  - de: EC Kuba DJ
+    en: EC Kuba DJ
+image: venue-hall-evening.jpg
+priceNote: null
+cancelled: false
+bookingLinks:
+  salsa-basics: https://www.eversports.de/sp/salsa-im-tangoloft-berlin
+  rueda-beginner: https://www.eversports.de/sp/salsa-im-tangoloft-berlin
+  salsa-beginner: https://www.eversports.de/sp/salsa-im-tangoloft-berlin
+  rueda-advanced: https://www.eversports.de/sp/salsa-im-tangoloft-berlin
+extras: []

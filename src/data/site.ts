@@ -74,10 +74,12 @@ export const site = {
          * low income. The cloakroom is always included.
          */
         tiers: [
-            { id: 'social', standard: 10, reduced: 8 },
-            { id: 'oneClass', standard: 12, reduced: 8 },
-            { id: 'twoClasses', standard: 20, reduced: 15 },
+            { id: 'social', standard: 12, reduced: 8 },
+            { id: 'oneClass', standard: 15, reduced: 10 },
+            { id: 'twoClasses', standard: 25, reduced: 18 },
         ],
+        /** Social dance alone with an Urban Sports Club check-in. */
+        uscSocial: 6,
     },
 
     /** Required for the Impressum under German law (§ 5 DDG). */

@@ -129,7 +129,7 @@ export const de = {
         eyebrowNext: 'Nächster Salsa Friday',
         /** The practical line under the headline, from the artboard. */
         metaTimes: 'Kurse 19:00 & 20:00 · Party ab 21:00',
-        metaPrices: 'Social 10 € · mit Kurs ab 12 € · Garderobe inklusive',
+        metaPrices: 'Social 12 € · mit Kurs ab 15 € · Garderobe inklusive',
         metaVenue: 'Tangoloft · Pfuelstraße 5, Kreuzberg',
         headline: `${keepTogether('Salsa Cubana')} & ${keepTogether('Rueda de Casino')} ${keepTogether('in Berlin')}`,
         tagline: 'Lerne Salsa. Triff Menschen. Tanz durch den Freitagabend.',
@@ -189,11 +189,13 @@ export const de = {
         priceStandard: 'Normalpreis',
         priceReduced: 'Studierende & geringes Einkommen',
         priceReducedShort: 'ermäßigt',
+        priceUscShort: 'USC',
+        priceUscSocial: 'Social mit Urban Sports Club Check-in:',
         priceReducedHeading: 'Ermäßigt',
         priceReducedNote:
             'Ermäßigt gilt für Studierende und Menschen mit geringem Einkommen.',
         priceTiers: {
-            social: 'Nur Social',
+            social: 'Social',
             oneClass: '1 Kurs + Social',
             twoClasses: '2 Kurse + Social',
         },
@@ -203,7 +205,7 @@ export const de = {
             twoClasses: '+2 Kurse',
         },
         cloakroomIncluded: 'Garderobe inklusive',
-        priceIncluded: 'Die Garderobe ist immer inklusive.',
+        priceIncluded: 'Garderobe inklusive',
         pricePayment:
             'Bar oder Karte vor Ort, vorab über Eversports oder Urban Sports Club.',
         crewHeading: 'Wer da ist',

@@ -99,7 +99,7 @@ export const en: Translation = {
         eyebrowDisplay: 'Salsa Friday · Tangoloft, Kreuzberg',
         eyebrowNext: 'Next Salsa Friday',
         metaTimes: 'Classes 19:00 & 20:00 · Social from 21:00',
-        metaPrices: 'Social 10 € · with a class from 12 € · cloakroom included',
+        metaPrices: 'Social 12 € · with a class from 15 € · cloakroom included',
         metaVenue: 'Tangoloft · Pfuelstraße 5, Kreuzberg',
         headline: `${keepTogether('Cuban Salsa')} & ${keepTogether('Rueda de Casino')} ${keepTogether('in Berlin')}`,
         tagline: 'Learn salsa. Meet people. Dance your way into the weekend.',
@@ -159,11 +159,13 @@ export const en: Translation = {
         priceStandard: 'Standard',
         priceReduced: 'Students & people on a low income',
         priceReducedShort: 'reduced',
+        priceUscShort: 'USC',
+        priceUscSocial: 'Social with an Urban Sports Club check-in:',
         priceReducedHeading: 'Reduced',
         priceReducedNote:
             'The reduced price is for students and people on a low income.',
         priceTiers: {
-            social: 'Social only',
+            social: 'Social',
             oneClass: '1 class + social',
             twoClasses: '2 classes + social',
         },
@@ -173,7 +175,7 @@ export const en: Translation = {
             twoClasses: '+2 classes',
         },
         cloakroomIncluded: 'cloakroom included',
-        priceIncluded: 'The cloakroom is always included.',
+        priceIncluded: 'Cloakroom included',
         pricePayment:
             'Cash or card at the door, or in advance through Eversports or Urban Sports Club.',
         crewHeading: 'Who is there',
