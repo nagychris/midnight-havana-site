@@ -16,11 +16,17 @@ Requests in Agent Runs usually come from the owner, who is not a developer.
   for another date), ask before changing anything. Never invent a booking
   link; leave it empty and say it is missing.
 - **Stay within the request.** Events (`src/data/events/`) and photos are
-  theirs to change freely. For anything else, such as other texts, prices
-  or design, first say in one or two sentences what would change and wait
-  for a yes.
-- **Never touch:** the legal pages (Impressum, Datenschutz, AGB and their
-  English versions), `netlify.toml`, `astro.config.mjs`, `package.json`,
+  theirs to change freely.
+- **Everything else on the website** (other texts, design, page layout,
+  prices, the logo and the legal pages): change it when the request
+  explicitly asks for that change, and only as much as asked. If the request
+  does not clearly ask for it, first say in one or two sentences what would
+  change and wait for a yes. Copy changes go into German and English.
+- **Legal pages** (Impressum, Datenschutz, AGB and their English versions):
+  use the exact wording the owner gives and keep both languages in step.
+  Never write legal text of your own; if they ask for that, ask them for the
+  wording.
+- **Never touch:** `netlify.toml`, `astro.config.mjs`, `package.json`,
   dependencies or scripts. If a request needs one of these, say that
   Christopher has to do it.
 - **Photos they send:** save under `src/assets/photos/` with a descriptive
